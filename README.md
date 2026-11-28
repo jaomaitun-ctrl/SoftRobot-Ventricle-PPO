@@ -67,6 +67,8 @@ Retraining or running SOFA needs a SOFA v26.06 build; see [`sofa_rl/ENVIRONMENT.
 | `SoftRobot_Ventricle_PPO.ipynb` | Tutorial notebook |
 | `sofa_rl/` | Everything else: SOFA scene, Gymnasium environment, PPO training and evaluation (`rl/`), Gradio app, patient 44 data, results (logs, models, recorded episodes), figures, 2-page summary (`summary.pdf`), environment spec |
 
+**2-page summary:** [open `summary.pdf`](https://raw.githubusercontent.com/jaomaitun-ctrl/SoftRobot-Ventricle-PPO/main/sofa_rl/summary.pdf) (direct link; GitHub's built-in PDF preview fails in Safari).
+
 ## Data
 
 The planned path, ventricle mesh and Kocher fiducials of one patient (patient 44, right side) come from
