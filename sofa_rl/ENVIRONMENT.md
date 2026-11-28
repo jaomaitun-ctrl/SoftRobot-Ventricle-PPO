@@ -6,6 +6,7 @@ Three levels of reproduction, from cheapest to full:
 
 | Level | What it reproduces | Needs |
 |---|---|---|
+| **View** | The 3D replay of the recorded SOFA insertions, results table and figures: [demo page](https://jaomaitun-ctrl.github.io/SoftRobot-Ventricle-PPO/) | A web browser; nothing to install |
 | **A** | Every table and figure in the notebook and summary, from the saved training logs and rollouts in `sofa_rl/results/` | Python ≥ 3.10 + `sofa_rl/requirements.txt` |
 | **B** | The evaluation rollouts (`results/rollouts/*.npz`) from the saved models | SOFA build (below) + `requirements-rl.txt` |
 | **C** | Training both policies from scratch | Same as B; ~1 h per run on 6 CPU cores |
