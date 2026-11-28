@@ -6,6 +6,8 @@ simulation. The robot enters at **Kocher's point**, leaves a rigid sheath at the
 right lateral ventricle, and must reach a target **80 mm** along a planned path without leaving the
 ventricle.
 
+**▶ Live demo page: https://jaomaitun-ctrl.github.io/SoftRobot-Ventricle-PPO/** (3D replay of the SOFA insertions, results; opens in any browser)
+
 The notebook walks through the full pipeline:
 - turning patient data (planned path, ventricle mesh, Kocher fiducials) into a simulation environment
 - wrapping the SOFA scene as a **Gymnasium environment** (`reset`/`step` on top of SofaPython3, no SofaGym)
@@ -56,6 +58,7 @@ the robot body strays from the path, and it also made the tip more accurate.
 pip install -r sofa_rl/requirements.txt
 jupyter notebook SoftRobot_Ventricle_PPO.ipynb    # runs without SOFA, from the saved logs and models
 python sofa_rl/app.py                            # Gradio demo: 3D replay, results, live SOFA runs
+python sofa_rl/build_pages.py                    # rebuild the static demo page in docs/
 ```
 
 Retraining or running SOFA needs a SOFA v26.06 build; see [`sofa_rl/ENVIRONMENT.md`](sofa_rl/ENVIRONMENT.md).
@@ -65,6 +68,7 @@ Retraining or running SOFA needs a SOFA v26.06 build; see [`sofa_rl/ENVIRONMENT.
 | Path | Contents |
 |---|---|
 | `SoftRobot_Ventricle_PPO.ipynb` | Tutorial notebook |
+| `docs/` | Static demo page served by GitHub Pages (built by `sofa_rl/build_pages.py`) |
 | `sofa_rl/` | Everything else: SOFA scene, Gymnasium environment, PPO training and evaluation (`rl/`), Gradio app, patient 44 data, results (logs, models, recorded episodes), figures, 2-page summary (`summary.pdf`), environment spec |
 
 **2-page summary:** [open `summary.pdf`](https://raw.githubusercontent.com/jaomaitun-ctrl/SoftRobot-Ventricle-PPO/main/sofa_rl/summary.pdf) (direct link; GitHub's built-in PDF preview fails in Safari).
